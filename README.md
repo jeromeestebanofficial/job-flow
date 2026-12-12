@@ -27,7 +27,7 @@ This repository contains:
 ## Repository Layout
 
 ```text
-JobFlow/
+job-flow/
 ├── backend/
 │   ├── app/
 │   │   ├── config.py                   # Environment-driven app settings
